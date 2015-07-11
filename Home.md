@@ -2,8 +2,3 @@
 
 #[Cozy](http://cozy.io/) Map
 Cozy-Map is an interactive maps.
-
-###Topics
-- User configurations
-- Map features
-- Data base
