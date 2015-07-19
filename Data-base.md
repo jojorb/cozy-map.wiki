@@ -1,4 +1,6 @@
 # API
+COZYdb [Model documentation](http://cozy.github.io/cozy-db/doc/classes/Model.html)  
+COZYdb [Controler documentation](http://cozy.github.io/cozy-db/doc/classes/Controller.html)
 
   * configuration (homedata data)
 
