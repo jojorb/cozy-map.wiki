@@ -1,10 +1,12 @@
 # API
 
-
-
   * configuration (homedata data)
 
+
 ### configuration
+configuration api is an api built to interact with user preferences.  
+User preferences are stored into a JSON object, describe as follow.
+
 route: [routes.coffee](https://github.com/RobyRemzy/cozy-map/blob/master/server/controllers/routes.coffee)  
 model: [homedata_model.coffee
 ](https://github.com/RobyRemzy/cozy-map/blob/master/server/models/homedata_model.coffee)  
