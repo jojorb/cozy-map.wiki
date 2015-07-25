@@ -2,3 +2,4 @@
 
 #[Cozy](http://cozy.io/) Map
 Cozy-Map is an interactive maps.
+see more...
