@@ -34,8 +34,8 @@ ___
 
 ## fetching data
 
-* fetch OSM data
-* fetch open weather stations
+* ~~fetch OSM data~~
+* ~~fetch open weather stations~~
 * fetch highlight earthquake activity
 * fetch highlight volcanic activity
 * fetch airplane radar
