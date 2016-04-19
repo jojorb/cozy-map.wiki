@@ -1,20 +1,22 @@
 # Map Features
 
-## Geolocation
+## Search
 
-If you click on the side bar search icon you will see 2 icons. Click on one of them to switch it show/hide inside the sidebar.
+On the sidebar search panel you are able to select two icons.  
+Double click on one of them to alternate the show/hide function.  
 
-search are https requests from [OSM/Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) and include also reverse geocoding `latitude longitude`.  
+Search are all in `https` requests to [OSM/Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) and include also the reverse geocoding feature as `latitude longitude`.  
 why is there no auto-completion [?](http://wiki.openstreetmap.org/wiki/Nominatim_usage_policy#Unacceptable_Use)  
 For auto-completion there is a possibility to set up your own [OSRM server](https://github.com/Project-OSRM/osrm-backend/wiki/Running-OSRM)  
-or use some API such as [Mapzen](https://mapzen.com/projects/valhalla/) or [Mapbox's](https://www.mapbox.com/developers/api/directions/) geocoding services. Both of them are doing great things for Open street Map. Here for more informations about the Leaflet Routing Machine [LRM](http://www.liedman.net/leaflet-routing-machine/api/).
+or use some API such as [Mapzen](https://mapzen.com/projects/valhalla/) or [Mapbox's](https://www.mapbox.com/developers/api/directions/) geocoding services. Both of them are doing great things for Open street Map. Here are some more informations about the Leaflet Routing Machine [LRM](http://www.liedman.net/leaflet-routing-machine/api/).
 
-### Simple search with the marker icon.
+Leaflet Routing Machine API is based on Project-OSRM:  
 
-Technical info:  
-search is a via Project-OSRM API request  
+An example of a basic search via a Project-OSRM API request  
 `http://{server address}/{service}?{parameter}={value}`   
-`GET https://nominatim.openstreetmap.org/search` with  
+
+`GET https://nominatim.openstreetmap.org/search`  
+with  
 `https://nominatim.openstreetmap.org/search?q={} nation&limit=5&format=json&addressdetails=1&json_callback=_l_geocoder_11`
 
 The response is returned as JSON object by default. If you call from within Javascript and want to specify a callback function that should be called use the jsonp={callback name} parameter. Until 4.9.1 and output={json|gpx} parameter was supported, which is now removed.
@@ -29,22 +31,23 @@ Each response has the following general structure:
 }
 ```
 
-more informations [here](https://github.com/Project-OSRM/osrm-backend/wiki/Server-api)
+For more informations check that [here](https://github.com/Project-OSRM/osrm-backend/wiki/Server-api)
 
-general info:  
 
-There is no auto completion but after hit enter it will show you some nearby proposition.
-You are also able to paste some coordinates `latitude longitude` or `latitude, longitude`.
-As soon as it find the place you enter a marker will be dropped on the map and adjust a little focus. This marker is not draggable and will popup the address and some extend informations. Just double click on it to make it disappear. Only one marker at a time will be allow on map.
+### Simple search :markerIcon.
+There is no auto completion but after any hit on ENTER it will display some nearby propositions.
+You are also able to paste coordinates `latitude longitude` or `latitude, longitude`.
+As soon as it will find the place you query, a marker will be dropped on the map. This marker is not draggable and will popup the address and some extend informations. Just, double click on the marker to make it disappear. Only one marker at a time will be allow on map.
 
 ### Search a route with the car icon.
-This is a much complex way of search but more versatile. It works like the simple search but this time the markers are draggable and auto update the name of the place or the coordinates of where it stand. So it make it easier to find exactly where you want to start or end your trip by dragging it and check for the name of the place.  
-When both start and end path are filled-up, it will focus on the path to be readable from A to B and show you the kilometers and the average time to reach your destination. It's also provide you the steps with symbols of the momentum of your path. At anytime you can change you mind and add a side marker with the `+ icon` or drag the path line and extend it where you want with a third or more markers. Or you can reverse the way points A to B 2 B to A.
+This is a much complex way of search and more versatile. It work like the simple search but this time the markers are draggable and auto update address or coordinates of where it stand when drag end. It make it ease the way to find where you want to start or end your trip by dragging markers.  
+When both start and end path are filled-up, it will focus on the Bbox route from A to B.  
+Info like the the kilometers and average time to reach your destination are available as well as the steps with symbols of the momentum of your path.  
+At anytime, you can update your way and add an extra marker with the `+` button or simply drag the path line to extend it where you want, it will add a third markers for you. Reverse the way points is an option with up and down arrow.
 
 ### Search a Point Of Interest OSM Nodes _soon_
-
-it use the request Overpass API
-A simple overpass request to fetch data from OSM look like: 
+it use the Overpass API
+A simple overpass request to fetch data from OSM look like:
 
 ```js
 url: 'http://overpass-api.de/api/interpreter?data=' +
@@ -71,7 +74,7 @@ url: 'http://overpass-api.de/api/interpreter?data=' +
 ';out;',
 ```
 
-if the name is in several words don't forget to give them '""' like this:
+if the name contain several words don't forget to give them '" "' like this:
 
 ```js
 url: 'http://overpass-api.de/api/interpreter?data=' +
@@ -90,3 +93,4 @@ Expose the center of the map inside the address bar `#zomm/latitude/longitude`.
 
 ex: `http://localhost:9099/#3/46.86/3.87`  
 *should be able to update your position by enter a new position directly inside the address bar.*
+
