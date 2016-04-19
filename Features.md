@@ -2,10 +2,21 @@
 
 ## Geolocation
 
-## Search: Point Of Interest
+If you click on the side bar search icon you will see 2 icons. Click on one of them to switch it show/hide inside the sidebar.
 
-### Overpass API
- A simpe overpass request to fetch data from OSM look like: 
+### Simple search with the marker icon.
+There is no auto completion but after hit enter it will show you some nearby proposition.
+You are also able to paste some coordinates `latitude longitude` or `latitude, longitude`.
+As soon as it find the place you enter a marker will be dropped on the map and adjust a little focus. This marker is not draggable and will popup the address and some extend informations. Just double click on it to make it disappear. Only one marker at a time will be allow on map.
+
+### Search a route with the car icon.
+This is a much complex way of search but more versatile. It works like the simple search but this time the markers are draggable and auto update the name of the place or the coordinates of where it stand. So it make it easier to find exactly where you want to start or end your trip by dragging it and check for the name of the place.  
+When both start and end path are filled-up, it will focus on the path to be readable from A to B and show you the kilometers and the average time to reach your destination. It's also provide you the steps with symbols of the momentum of your path. At anytime you can change you mind and add a side marker with the `+ icon` or drag the path line and extend it where you want with a third or more markers. Or you can reverse the way points A to B 2 B to A.
+
+### Search a Point Of Interest OSM Nodes _soon_
+
+it use the request Overpass API
+A simple overpass request to fetch data from OSM look like: 
 
 ```js
 url: 'http://overpass-api.de/api/interpreter?data=' +
@@ -32,7 +43,7 @@ url: 'http://overpass-api.de/api/interpreter?data=' +
 ';out;',
 ```
 
-if the name is in sevral words don't forget to give them '""' like this:
+if the name is in several words don't forget to give them '""' like this:
 
 ```js
 url: 'http://overpass-api.de/api/interpreter?data=' +
@@ -43,8 +54,3 @@ url: 'http://overpass-api.de/api/interpreter?data=' +
 
 name can help you to go deeper into your search, as many other way given by osm.
 
-## Search: Directions
-
-## Mini Map
-
-## Zoom
