@@ -10,6 +10,29 @@ For auto-completion there is a possibility to set up your own [OSRM server](http
 or use some API such as [Mapzen](https://mapzen.com/projects/valhalla/) or [Mapbox's](https://www.mapbox.com/developers/api/directions/) geocoding services. Both of them are doing great things for Open street Map. Here for more informations about the Leaflet Routing Machine [LRM](http://www.liedman.net/leaflet-routing-machine/api/).
 
 ### Simple search with the marker icon.
+
+Technical info:  
+search is a via Project-OSRM API request  
+`http://{server address}/{service}?{parameter}={value}`   
+`GET https://nominatim.openstreetmap.org/search` with  
+`https://nominatim.openstreetmap.org/search?q={} nation&limit=5&format=json&addressdetails=1&json_callback=_l_geocoder_11`
+
+The response is returned as JSON object by default. If you call from within Javascript and want to specify a callback function that should be called use the jsonp={callback name} parameter. Until 4.9.1 and output={json|gpx} parameter was supported, which is now removed.
+
+Each response has the following general structure:
+
+```json
+{
+  "status": 200,
+  "status_message": "Message text",
+  .....
+}
+```
+
+more informations [here](https://github.com/Project-OSRM/osrm-backend/wiki/Server-api)
+
+general info:  
+
 There is no auto completion but after hit enter it will show you some nearby proposition.
 You are also able to paste some coordinates `latitude longitude` or `latitude, longitude`.
 As soon as it find the place you enter a marker will be dropped on the map and adjust a little focus. This marker is not draggable and will popup the address and some extend informations. Just double click on it to make it disappear. Only one marker at a time will be allow on map.
@@ -59,3 +82,11 @@ url: 'http://overpass-api.de/api/interpreter?data=' +
 
 name can help you to go deeper into your search, as many other way given by osm.
 
+### Location
+Location can be switch on/off and is based on informations from your web browser [W3C Geolocation API](https://en.wikipedia.org/wiki/W3C_Geolocation_API).
+
+### Hash address bar
+Expose the center of the map inside the address bar `#zomm/latitude/longitude`.  
+
+ex: `http://localhost:9099/#3/46.86/3.87`  
+*should be able to update your position by enter a new position directly inside the address bar.*
