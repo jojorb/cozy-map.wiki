@@ -4,6 +4,11 @@
 
 If you click on the side bar search icon you will see 2 icons. Click on one of them to switch it show/hide inside the sidebar.
 
+search are https requests from [OSM/Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) and include also reverse geocoding `latitude longitude`.  
+why is there no auto-completion [?](http://wiki.openstreetmap.org/wiki/Nominatim_usage_policy#Unacceptable_Use)  
+For auto-completion there is a possibility to set up your own [OSRM server](https://github.com/Project-OSRM/osrm-backend/wiki/Running-OSRM)  
+or use some API such as [Mapzen](https://mapzen.com/projects/valhalla/) or [Mapbox's](https://www.mapbox.com/developers/api/directions/) geocoding services. Both of them are doing great things for Open street Map. Here for more informations about the Leaflet Routing Machine [LRM](http://www.liedman.net/leaflet-routing-machine/api/).
+
 ### Simple search with the marker icon.
 There is no auto completion but after hit enter it will show you some nearby proposition.
 You are also able to paste some coordinates `latitude longitude` or `latitude, longitude`.
