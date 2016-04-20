@@ -11,6 +11,11 @@ ___
 
 ___
 
+* upate Twitter konnector to fetch geo-location [x](https://github.com/cozy-labs/konnectors/blob/master/server/konnectors/twitter.coffee) to render only those with geo-location on Map (in option photo with the tweet)
+* create a Facebook konnector to fetch post with places (in option photo with the post)
+
+___
+
 * update Kyou to fetch the geodata files from iot
 * render kyou fetched data on a map
 
@@ -34,14 +39,11 @@ ___
 
 ## fetching data
 
-* ~~fetch OSM data~~
-* ~~fetch open weather stations~~
+* fetch OSM data
+* fetch open weather stations ✓ 
 * fetch highlight earthquake activity
 * fetch highlight volcanic activity
 * fetch airplane radar
-
-
-
 
 
 
