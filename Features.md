@@ -1,5 +1,22 @@
 # Map Features
 
+### quick words about mapping on webapp
+Making a web map, which uses the "tiles" from most Map webservice like google map openstreetmap ..., they will be in Sperical Mercator (EPSG 3857 or srid: 900913). But, even though the map is in Web Mercator(EPSG: 3857), the actual coordinates (latitude, longitude) used are in lat-long (EPSG: 4326), so you give the coordinates in Lat-long, and the API automatically transforms it to the appropriate Web Mercator coordinates.  
+**example:**  
+
+When pushing a .GeoJSON (EPSG:4326) data to Leaflet, the API automatically switch data to EPSG:3857.
+
+In fact:  
+EPSG 4326 uses a coordinate system the same as a GLOBE (curved surface). EPSG 3857 uses a coordinate system the same as a MAP (flat surface).
+
+EPSG: 4326 uses a coordinate system on the surface of a sphere or ellipsoid of reference.
+EPSG: 3857 uses a coordinate system PROJECTED from the surface of the sphere or ellipsoid to a flat surface.
+
+Example of Tiles behavior:
+more info [here](https://en.wikipedia.org/wiki/Tiled_web_map)
+![tiles](http://www.intechopen.com/source/html/38302/media/TilePyramid.jpg)
+
+
 ## Search
 
 On the sidebar search panel you are able to select two icons.  
@@ -45,7 +62,7 @@ When both start and end path are filled-up, it will focus on the Bbox route from
 Info like the the kilometers and average time to reach your destination are available as well as the steps with symbols of the momentum of your path.  
 At anytime, you can update your way and add an extra marker with the `+` button or simply drag the path line to extend it where you want, it will add a third markers for you. Reverse the way points is an option with up and down arrow.
 
-### Search a Point Of Interest OSM Nodes _soon_
+### Search a Point Of Interest OSM Nodes
 it use the Overpass API
 A simple overpass request to fetch data from OSM look like:
 
@@ -84,6 +101,7 @@ url: 'http://overpass-api.de/api/interpreter?data=' +
 ```
 
 name can help you to go deeper into your search, as many other way given by osm.
+double click on the marker icon will remove the marker and the located poi from the map.
 
 ### Location
 Location can be switch on/off and is based on informations from your web browser [W3C Geolocation API](https://en.wikipedia.org/wiki/W3C_Geolocation_API).
