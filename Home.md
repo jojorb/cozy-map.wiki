@@ -10,10 +10,8 @@ The App should be design by steps.
 * Having fun with Carto Data!
 * Having fun with Carto Data with style would be even better!!!
 
-## [How To contribute](https://github.com/RobyRemzy/cozy-map/wiki/contribute)
-
-## [Map Features](https://github.com/RobyRemzy/cozy-map/wiki/Features)
-
-## [Map improvement](https://github.com/RobyRemzy/cozy-map/wiki/improvement)
-
 ## [App Help](https://github.com/RobyRemzy/cozy-map/wiki/apphelp)
+
+## [API Help](https://github.com/RobyRemzy/cozy-map/wiki/apihelp)
+
+## [App improvement](https://github.com/RobyRemzy/cozy-map/wiki/improvement)
