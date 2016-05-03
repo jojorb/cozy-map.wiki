@@ -15,3 +15,5 @@ The App should be design by steps.
 ## [Map Features](https://github.com/RobyRemzy/cozy-map/wiki/Features)
 
 ## [Map improvement](https://github.com/RobyRemzy/cozy-map/wiki/improvement)
+
+## [App Help](https://github.com/RobyRemzy/cozy-map/wiki/apphelp)
