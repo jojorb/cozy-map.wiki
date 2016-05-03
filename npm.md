@@ -1,7 +1,0 @@
-# NPM
-
-## Package
-
-## Travis
-
-## Build
