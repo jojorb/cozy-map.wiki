@@ -1,12 +1,44 @@
-here you can find some help about some of the app fearures.
+here you can find some help about some of the app features.
 
 ## Explore
 
-* Find a place
-* Find your way
-* [Easy data mining on OpenStreetMap](https://github.com/RobyRemzy/cozy-map/wiki/_new#easy-data-mining-on-openstreetmap)
+* [Find a place](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#find-a-place)
+* [Find your way](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#find-your-way)
+* [Easy data mining on OpenStreetMap](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#easy-data-mining-on-openstreetmap)
 
 
+
+### Find a place
+
+The search engine is powered by [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) the same engine use by Open Street Map. It should accept many kind of requests.
+
+* address
+* latitude, longitude
+* Burger King, Paris
+
+It's always a good idea to be as specific as possible. The results are limited to 5 answers, most of the time close to your map view.
+
+It is not possible to have the benefit of the auto completion with the API provided by OSM Nomitim. If needed Nominatim is an Open Source project and can be installed on a personal server.
+
+If you search was clear enough for Nominatim to find the place it will drop a marker on the map, the same thing will happened if you pick one of the five selected answers.
+The Popup should display the address requested with some extend informations.
+To remove the marker from the map "double click" on that one.
+
+## Find your way
+
+The search engine is powered by [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) the same engine use by Open Street Map. It should accept many kind of requests.
+
+* address
+* latitude, longitude
+* Burger King, Paris
+
+It's always a good idea to be as specific as possible. The results are limited to 5 answers, most of the time close to your map view.
+
+It is not possible to have the benefit of the auto completion with the API provided by OSM Nomitim. If needed Nominatim is an Open Source project and can be installed on a personal server.
+
+Once the first slug "start" filled up, a draggable marker will be dropped on map. It mean that at anytime you can interact with your requests and update it on map. If you drag the marker to a place witch is unknown by Nominatim it will display the latitude, longitude (N45.3367, E5.4492) *N for North and E for East*.
+
+Once the second slug "end" filled up, a second marker should be dropped on map, it could take some times to compute the whole way by road, when it's done a red line should appear and the map should fit in the start to end points. This feature work better if you start from a lower zoom level (country scale for city to city path).
 
 ### Easy data mining on OpenStreetMap
 
