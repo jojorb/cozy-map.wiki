@@ -6,7 +6,14 @@ here you can find some help about some of the app features.
 * [Find your way](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#find-your-way)
 * [Easy data mining on OpenStreetMap](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#easy-data-mining-on-openstreetmap)
 
+## Map Layers
 
+* [Basemap](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#basemap)
+* [Overlay](https://github.com/RobyRemzy/cozy-map/wiki/apphelp#overlay)
+
+
+
+---
 
 ### Find a place
 
@@ -24,7 +31,7 @@ If you search was clear enough for Nominatim to find the place it will drop a ma
 The Popup should display the address requested with some extend informations.
 To remove the marker from the map "double click" on that one.
 
-## Find your way
+### Find your way
 
 The search engine is powered by [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) the same engine use by Open Street Map. It should accept many kind of requests.
 
@@ -94,3 +101,47 @@ to know the very state of you query open the console of you browser (ex: CRTL + 
 sometimes Overpass cannot define the NorthEast latitude and longitude, it happen often next to the sea or next to a not well known area. Move the map or zoom out/in and send an other query. In any case F5 or refresh the whole page can save some times  
 
 double click on the marker didn't remove all your past query's requests. sometimes it can be "glitchy" and the double click was miss understood with a drag action. In that case drop a new marker move it and then do a clean double click on that one to remove everything. you can also try to refresh the whole page, it should do the job in most case scenarios.
+
+
+
+---
+
+### Basemap
+
+Web map, which uses "tiles" will be in Spherical Mercator (EPSG 3857 or srid: 900913). The actual coordinates used are in latitude, longitude (EPSG: 4326). The API automatically transforms it to the appropriate Web Mercator coordinates.
+
+Web map tiles images (mostly .png) are served through a REST API, with a URL like http://server/Z/X/Y.png, where Z is the zoom level, and X for latitude Y for the longitude.
+
+Vector tiles can include geodata to be render on the fly, see that as a pre-rendered raster map tiles with a reduced data transfer. Most of the time those premium tiles are provided under an API with a user key. (Mapbox, Mapzen ect...)
+
+provider examples:
+
+Thunderforest:
+
+```
+https://{s}.tile.thunderforest.com/outdoors/{z}/{x}/{y}.png
+https://{s}.tile.thunderforest.com/cycle/{z}/{x}/{y}.png
+```
+
+Mapbox: note that you need a token (free after registration)
+
+```
+https://{z}.tiles.mapbox.com/v4/aj.um7z9lus/{z}/{x}/{y}.png?access_token=
+https://{z}.tiles.mapbox.com/v4/andreasviglakis.76e0cee7/{z}/{x}/{y}.png?access_token=
+```
+
+---
+
+### Overlay
+
+Overlay are some database with geo reference to be display on map.
+about the coordinates example:
+
+when pushing a .GeoJSON (EPSG:4326) data to Leaflet, the API automatically switch data to EPSG:3857.
+
+In fact:  
+EPSG 4326 uses a coordinate system the same as a globe (curved surface).  
+EPSG 3857 uses a coordinate system the same as a map (flat surface).
+
+EPSG: 4326 uses a coordinate system on the surface of a sphere or ellipsoid of reference.
+EPSG: 3857 uses a coordinate system projected from the surface of the sphere or ellipsoid to a flat surface.
