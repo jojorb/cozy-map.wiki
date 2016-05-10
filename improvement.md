@@ -9,11 +9,39 @@
 
 There are probably some bunch of Konnectors ideas around that App, let us know which one you would like here or there: [Cozy Forum](https://forum.cozy.io/).
 
+some idea could be already **in App** or could be **planned**. It mean that there is aleary a small proof of concept, like a git file or any simple source already render somewhere. Some other are **not planned** it mean that it could be done with some adjustments.
+
+How To Help?  
+If you have a request or an idea you can submit it [here](https://github.com/RobyRemzy/cozy-map/issues/16) or better you can build a proof of concept with a sample and submit [here too](https://github.com/RobyRemzy/cozy-map/issues/16).
+
+### sample
+
+How to create or use the sample? Download or fork that [Git](https://gist.github.com/RobyRemzy/803d0d4bed379633d760c64f860e1d14) drop it into a new folder. If you don't have a server installed just do `npm install http-server -g` open a terminal go to the new folder with the index.html and do `http-server -p9099 -o --cors`. Edit your file.
+
 ## Konnector or Cozy-App
 
+quick list
+
+### in App
+
+- [x] fetch OSM data
+- [x] contribute to OSM (by link but not in app yet)
+- [x] fetch open weather stations
+- [x] fetch highlight earthquake activity
+- [x] fetch highlight volcanic activity (need a specific layer)
+
+### planned
+
+- [x] update HasteBin to fetch file to be used by Map (.yaml, .geojson .gpx ect...)
+- [x] [render contact on map](http://bl.ocks.org/RobyRemzy/27c88727054f1869e8c88bd721ff09b0)
+
+
+### not planned
+
+- [ ] filled-up some lat, lng slugs for Cozy-contact
 - [ ] geo-location during an address filled-up inside Cozy-contact with a minimap `div`
-- [ ] filled-up some lat, lng slugs inside Cozy-contact
 - [ ] render Cozy-contacts on map (layer by tags or all)
+- [ ] render photo on map
 - [ ] render a minimap for calendar event and/or alert with an address
 - [ ] render on map all the past events from calendar with an address
 
@@ -22,22 +50,15 @@ There are probably some bunch of Konnectors ideas around that App, let us know w
 
 - [ ] update Kyou to fetch the geodata files from iot
 
-- [x] update HasteBin to fetch file to be used by Map (.yaml, .geojson .gpx ect...)
 - [ ] update Cozy-Files to use stored geo-files (geojson, json, gpx, cvs, .kml ect...)
 - [ ] render a minimap (like flickr) for Cozy-image (image with geodata)
-- [ ] render contact on map
-- [ ] render photo on map
+
 - [ ] show habits from Kresus to Map
 
 - [ ] use Map search point/route to provide cost estimation for services
 
-- [x] contribute to OSM
 - [ ] contribute to Mapillary
 
-- [x] fetch OSM data
-- [x] fetch open weather stations
-- [x] fetch highlight earthquake activity
-- [ ] fetch highlight volcanic activity
 - [ ] fetch airplane radar
 
 
