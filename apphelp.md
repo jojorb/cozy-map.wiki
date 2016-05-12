@@ -110,9 +110,11 @@ double click on the marker didn't remove all your past query's requests. sometim
 
 Web map, which uses "tiles" will be in Spherical Mercator (EPSG 3857 or srid: 900913). The actual coordinates used are in latitude, longitude (EPSG: 4326). The API automatically transforms it to the appropriate Web Mercator coordinates.
 
-Web map tiles images (mostly .png) are served through a REST API, with a URL like http://server/Z/X/Y.png, where Z is the zoom level, and X for latitude Y for the longitude.
+Web map tiles images (mostly .png) are served through a REST API, with a URL like http://S.server/Z/X/Y.png, where S sometimes refer as the 'domain', Z is the zoom level, and X for latitude Y for the longitude.  
+**note** that Cozy only accept HTTPS tiles provider. *choose with care ;)*
 
-Vector tiles can include geodata to be render on the fly, see that as a pre-rendered raster map tiles with a reduced data transfer. Most of the time those premium tiles are provided under an API with a user key. (Mapbox, Mapzen ect...)
+About Vector Tiles:  
+Vector tiles are not fully supported right now but it has a lot of benefit, it should include geodata to be render on the fly. Vectors tiles are based on formulas and can be enlarged to infiniti without losing quality.
 
 provider examples:
 
@@ -122,13 +124,44 @@ Thunderforest:
 https://{s}.tile.thunderforest.com/outdoors/{z}/{x}/{y}.png
 https://{s}.tile.thunderforest.com/cycle/{z}/{x}/{y}.png
 ```
+[more open tile provider with preview](http://leaflet-extras.github.io/leaflet-providers/preview/)
 
-Mapbox: note that you need a token (free after registration)
+
+**Mapbox:** 
+
+note that you need a token (free after registration)  
+*change `[your token]` by your token `pk.xxx......`*  
+examples: [Satelitte](https://www.mapbox.com/maps/satellite/)
+[Outdoor](https://www.mapbox.com/maps/outdoors/)
+[Streets](https://www.mapbox.com/maps/streets/)
+[Light-Dark](https://www.mapbox.com/maps/light-dark/)
+
+
 
 ```
-https://{z}.tiles.mapbox.com/v4/aj.um7z9lus/{z}/{x}/{y}.png?access_token=
-https://{z}.tiles.mapbox.com/v4/andreasviglakis.76e0cee7/{z}/{x}/{y}.png?access_token=
+Mapbox Satelitte:
+https://api.mapbox.com/styles/v1/mapbox/satellite-streets-v9/tiles/{z}/{x}/{y}?access_token=[your token]
+
+Mapbox Outdoor:
+https://api.mapbox.com/styles/v1/mapbox/outdoors-v9/tiles/{z}/{x}/{y}?access_token=[your token]
+
+Mapbox Streets:
+https://api.mapbox.com/styles/v1/mapbox/streets-v9/tiles/{z}/{x}/{y}?access_token=[your token]
+
+Mapbox light:
+https://api.mapbox.com/styles/v1/mapbox/light-v9/tiles/{z}/{x}/{y}?access_token=[your token]
+
+Mapbox dark:
+https://api.mapbox.com/styles/v1/mapbox/dark-v9/tiles/{z}/{x}/{y}?access_token=[your token]
+
 ```
+
+examples with users map design:
+```
+https://{z}.tiles.mapbox.com/v4/aj.um7z9lus/{z}/{x}/{y}.png?access_token=[your token]
+https://{z}.tiles.mapbox.com/v4/andreasviglakis.76e0cee7/{z}/{x}/{y}.png?access_token=[your token]
+```
+
 
 ---
 
