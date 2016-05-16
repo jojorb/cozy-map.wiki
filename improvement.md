@@ -16,7 +16,7 @@ If you have a request or an idea you can submit it [here](https://github.com/Rob
 
 ### sample
 
-How to create or use the sample? Download or fork that [Git](https://gist.github.com/RobyRemzy/803d0d4bed379633d760c64f860e1d14) drop it into a new folder. If you don't have a server installed just do `npm install http-server -g` open a terminal go to the new folder with the index.html and do `http-server -p9099 -o --cors`. Edit your file. You can also use the sample with Cozy SDK server less dev tool [Git](https://gist.github.com/RobyRemzy/8ceefc425951cc04e038b034fe60ca20) see how to properly use Cozy SDK [here](https://github.com/cozy-labs/cozy-sdk).
+How to create or use the sample? Download or fork that [Git](https://gist.github.com/RobyRemzy/803d0d4bed379633d760c64f860e1d14) drop it into a new folder. If you don't have a server installed just do `npm install http-server -g` open a terminal go to the new folder with the index.html and do `http-server -p9099 -o --cors`. Edit your file. You can also use the sample with Cozy SDK server less dev tool [Git](https://gist.github.com/RobyRemzy/8ceefc425951cc04e038b034fe60ca20) see how to properly use [Cozy browser sdk](https://github.com/cozy/cozy-browser-sdk) and "labs" Cozy SDK [here](https://github.com/cozy-labs/cozy-sdk).
 
 ## Konnector or Cozy-App
 
