@@ -31,6 +31,10 @@ If you search was clear enough for Nominatim to find the place it will drop a ma
 The Popup should display the address requested with some extend informations.
 To remove the marker from the map "double click" on that one.
 
+#### Edit with iD?
+
+This link appear inside the popup of the marker. when clicked, it will send you on the OpenStreetMap on edition "mod" where your marker was dropped. You may need to login to be able to enter, it's free and you can help to improve the OSM project.
+
 ### Find your way
 
 The search engine is powered by [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) the same engine use by Open Street Map. It should accept many kind of requests.
